@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta tags for SEO and responsiveness -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the latest AI and Machine Learning trends, technologies, and innovations. Interactive showcase of artificial intelligence applications and future possibilities.">
+    <meta name="keywords" content="AI, Artificial Intelligence, Machine Learning, Deep Learning, Neural Networks, Data Science, Technology Trends">
+    <meta name="author" content="AI Trends Hub">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags for Social Media -->
+    <meta property="og:title" content="AI Trends Hub - Machine Learning Innovations">
+    <meta property="og:description" content="Discover cutting-edge AI technologies and machine learning trends shaping the future">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://your-domain.com">
+    <meta property="og:image" content="./assets/og-image.jpg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AI Trends Hub - Machine Learning Innovations">
+    <meta name="twitter:description" content="Discover cutting-edge AI technologies and machine learning trends shaping the future">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="./assets/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16x16.png">
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="./manifest.json">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <title>AI Trends Hub | Machine Learning & Artificial Intelligence Innovations</title>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="ai-brain">
+                <div class="neural-network">
+                    <div class="node"></div>
+                    <div class="node"></div>
+                    <div class="node"></div>
+                    <div class="node"></div>
+                    <div class="connection"></div>
+                    <div class="connection"></div>
+                    <div class="connection"></div>
+                </div>
+            </div>
+            <h2>Initializing AI Systems...</h2>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <!-- Logo -->
+                <div class="nav-logo">
+                    <i class="fas fa-brain"></i>
+                    <span>AI Trends Hub</span>
+                </div>
+                
+                <!-- Navigation Menu -->
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#trends" class="nav-link">AI Trends</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#showcase" class="nav-link">Showcase</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#technologies" class="nav-link">Technologies</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#insights" class="nav-link">Insights</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+                
+                <!-- Mobile Menu Toggle -->
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+                
+                <!-- Theme Toggle -->
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            The Future of
+                            <span class="gradient-text">Artificial Intelligence</span>
+                            is Here
+                        </h1>
+                        <p class="hero-description">
+                            Explore cutting-edge AI technologies, machine learning innovations, and the transformative power of artificial intelligence shaping our world.
+                        </p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary" id="explore-btn">
+                                <i class="fas fa-rocket"></i>
+                                Explore AI Trends
+                            </button>
+                            <button class="btn btn-secondary" id="learn-more-btn">
+                                <i class="fas fa-play"></i>
+                                Watch Demo
+                            </button>
+                        </div>
+                        
+                        <!-- AI Stats Counter -->
+                        <div class="stats-container">
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="95">0</span>
+                                <span class="stat-label">AI Accuracy</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="2024">0</span>
+                                <span class="stat-label">Latest Updates</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="150">0</span>
+                                <span class="stat-label">Technologies</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Interactive AI Visualization -->
+                    <div class="hero-visual">
+                        <div class="ai-visualization">
+                            <div class="neural-grid">
+                                <div class="neural-layer layer-1">
+                                    <div class="neuron active" data-delay="0"></div>
+                                    <div class="neuron" data-delay="200"></div>
+                                    <div class="neuron" data-delay="400"></div>
+                                    <div class="neuron" data-delay="600"></div>
+                                </div>
+                                <div class="neural-layer layer-2">
+                                    <div class="neuron" data-delay="800"></div>
+                                    <div class="neuron" data-delay="1000"></div>
+                                    <div class="neuron" data-delay="1200"></div>
+                                    <div class="neuron" data-delay="1400"></div>
+                                    <div class="neuron" data-delay="1600"></div>
+                                    <div class="neuron" data-delay="1800"></div>
+                                </div>
+                                <div class="neural-layer layer-3">
+                                    <div class="neuron" data-delay="2000"></div>
+                                    <div class="neuron" data-delay="2200"></div>
+                                    <div class="neuron" data-delay="2400"></div>
+                                </div>
+                            </div>
+                            <div class="data-flow">
+                                <div class="data-particle" style="--delay: 0s;"></div>
+                                <div class="data-particle" style="--delay: 0.5s;"></div>
+                                <div class="data-particle" style="--delay: 1s;"></div>
+                                <div class="data-particle" style="--delay: 1.5s;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Scroll Indicator -->
+                <div class="scroll-indicator">
+                    <div class="scroll-arrow">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Trends Section -->
+        <section id="trends" class="section trends-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Latest AI Trends</h2>
+                    <p class="section-subtitle">Discover the most impactful artificial intelligence trends transforming industries worldwide</p>
+                </div>
+                
+                <div class="trends-grid">
+                    <!-- Trend Card 1: Generative AI -->
+                    <article class="trend-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="trend-icon">
+                            <i class="fas fa-magic"></i>
+                        </div>
+                        <div class="trend-content">
+                            <h3>Generative AI Revolution</h3>
+                            <p>Large Language Models and AI-generated content are reshaping creative industries, from text and images to code generation.</p>
+                            <div class="trend-stats">
+                                <span class="stat">
+                                    <i class="fas fa-chart-line"></i>
+                                    <span>300% Growth</span>
+                                </span>
+                                <span class="stat">
+                                    <i class="fas fa-users"></i>
+                                    <span>2B+ Users</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="trend-visual">
+                            <div class="generative-ai-demo">
+                                <div class="text-generation">
+                                    <div class="typing-indicator">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Trend Card 2: Computer Vision -->
+                    <article class="trend-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="trend-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="trend-content">
+                            <h3>Advanced Computer Vision</h3>
+                            <p>Real-time object detection, facial recognition, and autonomous systems powered by sophisticated neural networks.</p>
+                            <div class="trend-stats">
+                                <span class="stat">
+                                    <i class="fas fa-accuracy"></i>
+                                    <span>99.5% Accuracy</span>
+                                </span>
+                                <span class="stat">
+                                    <i class="fas fa-clock"></i>
+                                    <span>Real-time</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="trend-visual">
+                            <div class="computer-vision-demo">
+                                <div class="detection-grid">
+                                    <div class="detection-box" style="--delay: 0s;"></div>
+                                    <div class="detection-box" style="--delay: 0.5s;"></div>
+                                    <div class="detection-box" style="--delay: 1s;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Trend Card 3: Natural Language Processing -->
+                    <article class="trend-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="trend-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <div class="trend-content">
+                            <h3>Natural Language Processing</h3>
+                            <p>Conversational AI, sentiment analysis, and language translation breaking communication barriers globally.</p>
+                            <div class="trend-stats">
+                                <span class="stat">
+                                    <i class="fas fa-globe"></i>
+                                    <span>100+ Languages</span>
+                                </span>
+                                <span class="stat">
+                                    <i class="fas fa-brain"></i>
+                                    <span>Human-like</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="trend-visual">
+                            <div class="nlp-demo">
+                                <div class="chat-bubble">
+                                    <div class="message-indicator"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Trend Card 4: Edge AI -->
+                    <article class="trend-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="trend-icon">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                        <div class="trend-content">
+                            <h3>Edge AI Computing</h3>
+                            <p>Bringing AI processing directly to devices, enabling real-time decisions without cloud dependency.</p>
+                            <div class="trend-stats">
+                                <span class="stat">
+                                    <i class="fas fa-bolt"></i>
+                                    <span>&lt;1ms Latency</span>
+                                </span>
+                                <span class="stat">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>Private</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="trend-visual">
+                            <div class="edge-ai-demo">
+                                <div class="device-network">
+                                    <div class="device-node" style="--delay: 0s;"></div>
+                                    <div class="device-node" style="--delay: 0.3s;"></div>
+                                    <div class="device-node" style="--delay: 0.6s;"></div>
+                                    <div class="connection-line"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Showcase Section -->
+        <section id="showcase" class="section showcase-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Interactive AI Showcase</h2>
+                    <p class="section-subtitle">Experience AI technologies through interactive demonstrations</p>
+                </div>
+                
+                <div class="showcase-container">
+                    <!-- Demo Tabs -->
+                    <div class="demo-tabs">
+                        <button class="tab-btn active" data-tab="image-recognition">
+                            <i class="fas fa-image"></i>
+                            Image Recognition
+                        </button>
+                        <button class="tab-btn" data-tab="text-analysis">
+                            <i class="fas fa-file-text"></i>
+                            Text Analysis
+                        </button>
+                        <button class="tab-btn" data-tab="prediction">
+                            <i class="fas fa-chart-line"></i>
+                            Predictions
+                        </button>
+                    </div>
+                    
+                    <!-- Demo Content -->
+                    <div class="demo-content">
+                        <!-- Image Recognition Demo -->
+                        <div class="demo-panel active" id="image-recognition">
+                            <div class="demo-interface">
+                                <div class="upload-area" id="image-upload">
+                                    <i class="fas fa-cloud-upload-alt"></i>
+                                    <p>Drag & Drop an image or click to upload</p>
+                                    <input type="file" accept="image/*" id="image-input" hidden>
+                                </div>
+                                <div class="analysis-results" id="image-results">
+                                    <div class="result-item">
+                                        <span class="label">Object Detected:</span>
+                                        <span class="value" id="detected-object">---</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="label">Confidence:</span>
+                                        <span class="value" id="confidence-score">---</span>
+                                    </div>
+                                    <div class="confidence-bar">
+                                        <div class="confidence-fill" id="confidence-fill"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Text Analysis Demo -->
+                        <div class="demo-panel" id="text-analysis">
+                            <div class="demo-interface">
+                                <div class="text-input-area">
+                                    <textarea id="text-input" placeholder="Enter text for sentiment analysis..."></textarea>
+                                    <button class="btn btn-primary" id="analyze-text">
+                                        <i class="fas fa-search"></i>
+                                        Analyze Sentiment
+                                    </button>
+                                </div>
+                                <div class="analysis-results" id="text-results">
+                                    <div class="sentiment-indicator">
+                                        <div class="sentiment-emoji" id="sentiment-emoji">😐</div>
+                                        <div class="sentiment-label" id="sentiment-label">Neutral</div>
+                                    </div>
+                                    <div class="sentiment-breakdown">
+                                        <div class="sentiment-bar">
+                                            <span class="sentiment-type">Positive</span>
+                                            <div class="sentiment-progress">
+                                                <div class="sentiment-fill positive" id="positive-fill"></div>
+                                            </div>
+                                            <span class="sentiment-value" id="positive-value">0%</span>
+                                        </div>
+                                        <div class="sentiment-bar">
+                                            <span class="sentiment-type">Negative</span>
+                                            <div class="sentiment-progress">
+                                                <div class="sentiment-fill negative" id="negative-fill"></div>
+                                            </div>
+                                            <span class="sentiment-value" id="negative-value">0%</span>
+                                        </div>
+                                        <div class="sentiment-bar">
+                                            <span class="sentiment-type">Neutral</span>
+                                            <div class="sentiment-progress">
+                                                <div class="sentiment-fill neutral" id="neutral-fill"></div>
+                                            </div>
+                                            <span class="sentiment-value" id="neutral-value">100%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Prediction Demo -->
+                        <div class="demo-panel" id="prediction">
+                            <div class="demo-interface">
+                                <div class="prediction-controls">
+                                    <h4>AI Market Prediction Simulator</h4>
+                                    <div class="control-group">
+                                        <label for="data-points">Data Points:</label>
+                                        <input type="range" id="data-points" min="10" max="100" value="50">
+                                        <span id="data-points-value">50</span>
+                                    </div>
+                                    <div class="control-group">
+                                        <label for="prediction-model">Model:</label>
+                                        <select id="prediction-model">
+                                            <option value="linear">Linear Regression</option>
+                                            <option value="polynomial">Polynomial</option>
+                                            <option value="neural">Neural Network</option>
+                                        </select>
+                                    </div>
+                                    <button class="btn btn-primary" id="generate-prediction">
+                                        <i class="fas fa-chart-line"></i>
+                                        Generate Prediction
+                                    </button>
+                                </div>
+                                <div class="prediction-chart" id="prediction-chart">
+                                    <canvas id="chart-canvas" width="400" height="200"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technologies Section -->
+        <section id="technologies" class="section technologies-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">AI Technologies Stack</h2>
+                    <p class="section-subtitle">Explore the powerful technologies driving AI innovation</p>
+                </div>
+                
+                <div class="tech-grid">
+                    <!-- Deep Learning -->
+                    <div class="tech-card" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="tech-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <h3>Deep Learning</h3>
+                        <p>Multi-layered neural networks capable of learning complex patterns and representations from data.</p>
+                        <div class="tech-features">
+                            <span class="feature">CNNs</span>
+                            <span class="feature">RNNs</span>
+                            <span class="feature">Transformers</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Machine Learning -->
+                    <div class="tech-card" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="tech-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>Machine Learning</h3>
+                        <p>Algorithms that improve automatically through experience without being explicitly programmed.</p>
+                        <div class="tech-features">
+                            <span class="feature">Supervised</span>
+                            <span class="feature">Unsupervised</span>
+                            <span class="feature">Reinforcement</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Natural Language -->
+                    <div class="tech-card" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="tech-icon">
+                            <i class="fas fa-language"></i>
+                        </div>
+                        <h3>Natural Language</h3>
+                        <p>Understanding and generating human language through sophisticated computational linguistics.</p>
+                        <div class="tech-features">
+                            <span class="feature">BERT</span>
+                            <span class="feature">GPT</span>
+                            <span class="feature">T5</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Computer Vision -->
+                    <div class="tech-card" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="tech-icon">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <h3>Computer Vision</h3>
+                        <p>Enabling machines to interpret and understand visual information from the world.</p>
+                        <div class="tech-features">
+                            <span class="feature">Object Detection</span>
+                            <span class="feature">Image Segmentation</span>
+                            <span class="feature">Face Recognition</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Reinforcement Learning -->
+                    <div class="tech-card" data-aos="zoom-in" data-aos-delay="500">
+                        <div class="tech-icon">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <h3>Reinforcement Learning</h3>
+                        <p>Training agents to make decisions through interaction with environments and reward systems.</p>
+                        <div class="tech-features">
+                            <span class="feature">Q-Learning</span>
+                            <span class="feature">Policy Gradient</span>
+                            <span class="feature">Actor-Critic</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Edge Computing -->
+                    <div class="tech-card" data-aos="zoom-in" data-aos-delay="600">
+                        <div class="tech-icon">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                        <h3>Edge Computing</h3>
+                        <p>Bringing AI processing closer to data sources for real-time, low-latency applications.</p>
+                        <div class="tech-features">
+                            <span class="feature">IoT Integration</span>
+                            <span class="feature">Real-time Processing</span>
+                            <span class="feature">Privacy Protection</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Insights Section -->
+        <section id="insights" class="section insights-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">AI Insights & Analytics</h2>
+                    <p class="section-subtitle">Real-time data and predictions about AI adoption and trends</p>
+                </div>
+                
+                <div class="insights-grid">
+                    <!-- Market Growth Chart -->
+                    <div class="insight-card large" data-aos="fade-up">
+                        <div class="insight-header">
+                            <h3>AI Market Growth</h3>
+                            <div class="insight-controls">
+                                <button class="time-filter active" data-period="1y">1Y</button>
+                                <button class="time-filter" data-period="5y">5Y</button>
+                                <button class="time-filter" data-period="10y">10Y</button>
+                            </div>
+                        </div>
+                        <div class="chart-container">
+                            <canvas id="growth-chart" width="600" height="300"></canvas>
+                        </div>
+                        <div class="insight-stats">
+                            <div class="stat">
+                                <span class="stat-value">$190B</span>
+                                <span class="stat-label">Market Size 2024</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">37.3%</span>
+                                <span class="stat-label">CAGR 2024-2030</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Industry Adoption -->
+                    <div class="insight-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="insight-header">
+                            <h3>Industry Adoption</h3>
+                        </div>
+                        <div class="adoption-bars">
+                            <div class="adoption-item">
+                                <span class="industry">Healthcare</span>
+                                <div class="adoption-bar">
+                                    <div class="adoption-fill" style="width: 85%; --delay: 0s;"></div>
+                                </div>
+                                <span class="percentage">85%</span>
+                            </div>
+                            <div class="adoption-item">
+                                <span class="industry">Finance</span>
+                                <div class="adoption-bar">
+                                    <div class="adoption-fill" style="width: 78%; --delay: 0.2s;"></div>
+                                </div>
+                                <span class="percentage">78%</span>
+                            </div>
+                            <div class="adoption-item">
+                                <span class="industry">Automotive</span>
+                                <div class="adoption-bar">
+                                    <div class="adoption-fill" style="width: 72%; --delay: 0.4s;"></div>
+                                </div>
+                                <span class="percentage">72%</span>
+                            </div>
+                            <div class="adoption-item">
+                                <span class="industry">Retail</span>
+                                <div class="adoption-bar">
+                                    <div class="adoption-fill" style="width: 65%; --delay: 0.6s;"></div>
+                                </div>
+                                <span class="percentage">65%</span>
+                            </div>
+                            <div class="adoption-item">
+                                <span class="industry">Manufacturing</span>
+                                <div class="adoption-bar">
+                                    <div class="adoption-fill" style="width: 58%; --delay: 0.8s;"></div>
+                                </div>
+                                <span class="percentage">58%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Investment Trends -->
+                    <div class="insight-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="insight-header">
+                            <h3>Investment Trends</h3>
+                        </div>
+                        <div class="investment-chart">
+                            <div class="investment-item">
+                                <div class="investment-icon">
+                                    <i class="fas fa-magic"></i>
+                                </div>
+                                <div class="investment-info">
+                                    <span class="investment-category">Generative AI</span>
+                                    <span class="investment-amount">$25.2B</span>
+                                </div>
+                                <div class="investment-change positive">+145%</div>
+                            </div>
+                            <div class="investment-item">
+                                <div class="investment-icon">
+                                    <i class="fas fa-car"></i>
+                                </div>
+                                <div class="investment-info">
+                                    <span class="investment-category">Autonomous Vehicles</span>
+                                    <span class="investment-amount">$18.7B</span>
+                                </div>
+                                <div class="investment-change positive">+89%</div>
+                            </div>
+                            <div class="investment-item">
+                                <div class="investment-icon">
+                                    <i class="fas fa-heartbeat"></i>
+                                </div>
+                                <div class="investment-info">
+                                    <span class="investment-category">Healthcare AI</span>
+                                    <span class="investment-amount">$15.1B</span>
+                                </div>
+                                <div class="investment-change positive">+67%</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Live AI Activity -->
+                    <div class="insight-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="insight-header">
+                            <h3>Live AI Activity</h3>
+                            <div class="live-indicator">
+                                <div class="pulse"></div>
+                                <span>Live</span>
+                            </div>
+                        </div>
+                        <div class="activity-feed">
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                                <div class="activity-content">
+                                    <span class="activity-text">New AI model trained</span>
+                                    <span class="activity-time">2 min ago</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <div class="activity-content">
+                                    <span class="activity-text">Prediction accuracy: 97.8%</span>
+                                    <span class="activity-time">5 min ago</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="activity-content">
+                                    <span class="activity-text">1.2M users online</span>
+                                    <span class="activity-time">8 min ago</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <div class="activity-content">
+                                    <span class="activity-text">5TB data processed</span>
+                                    <span class="activity-time">12 min ago</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-subtitle">Ready to explore AI possibilities? Let's connect and innovate together</p>
+                </div>
+                
+                <div class="contact-container">
+                    <div class="contact-info" data-aos="fade-right">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <a href="mailto:hello@aitrendshub.com">hello@aitrendshub.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Phone</h4>
+                                <a href="tel:+1234567890">+1 (234) 567-890</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Location</h4>
+                                <span>San Francisco, CA</span>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="YouTube">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" data-aos="fade-left" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name">Your Name</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email">Your Email</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="subject" name="subject" required>
+                                <option value="">Select Subject</option>
+                                <option value="ai-consultation">AI Consultation</option>
+                                <option value="partnership">Partnership</option>
+                                <option value="technical-support">Technical Support</option>
+                                <option value="general-inquiry">General Inquiry</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <label for="message">Your Message</label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            <span class="btn-text">Send Message</span>
+                            <span class="btn-loading" style="display: none;">
+                                <i class="fas fa-spinner fa-spin"></i>
+                                Sending...
+                            </span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fas fa-brain"></i>
+                        <span>AI Trends Hub</span>
+                    </div>
+                    <p>Exploring the frontiers of artificial intelligence and machine learning to shape the future of technology.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="#trends">AI Trends</a></li>
+                            <li><a href="#showcase">Showcase</a></li>
+                            <li><a href="#technologies">Technologies</a></li>
+                            <li><a href="#insights">Insights</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#careers">Careers</a></li>
+                            <li><a href="#press">Press</a></li>
+                            <li><a href="#blog">Blog</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="#contact">Contact</a></li>
+                            <li><a href="#help">Help Center</a></li>
+                            <li><a href="#privacy">Privacy Policy</a></li>
+                            <li><a href="#terms">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2024 AI Trends Hub. All rights reserved.</p>
+                </div>
+                <div class="footer-tech">
+                    <span>Built with ❤️ using HTML5, CSS3 & JavaScript</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Cookie Consent Banner -->
+    <div class="cookie-banner" id="cookie-banner">
+        <div class="cookie-content">
+            <div class="cookie-text">
+                <i class="fas fa-cookie-bite"></i>
+                <span>We use cookies to enhance your browsing experience and analyze site traffic. By continuing to use this site, you agree to our use of cookies.</span>
+            </div>
+            <div class="cookie-actions">
+                <button class="btn btn-secondary" id="cookie-decline">Decline</button>
+                <button class="btn btn-primary" id="cookie-accept">Accept</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+    
+    <!-- AOS (Animate On Scroll) Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true,
+            offset: 100
+        });
+    </script>
+</body>
+</html>
