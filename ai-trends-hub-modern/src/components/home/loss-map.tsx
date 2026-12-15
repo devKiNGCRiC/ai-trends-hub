@@ -97,10 +97,10 @@ export function LossMap() {
           role="img"
           aria-label="Contour map of a loss function. A marker walks downhill from its starting point toward a valley."
         >
-          {/* The two lowest bands are shaded like lakes so the valleys read at a glance. */}
-          {bands.slice(0, 3).map((b) => (
-            <path key={`fill-${b.i}`} d={b.d} fill="hsl(var(--primary))" fillOpacity={0.07} />
-          ))}
+          {/* Valleys read like lakes: tint the whole map, then cover everything
+              above the third contour (d3 fills the area above a threshold) in paper. */}
+          <rect width={NX} height={NY} fill="hsl(var(--primary))" fillOpacity={0.16} />
+          {bands[3] && <path d={bands[3].d} fill="hsl(var(--surface))" />}
           {bands.map((b) => (
             <path
               key={b.i}
@@ -135,7 +135,7 @@ export function LossMap() {
           <div>
             Step {Math.max(0, shown - 1)}
             <span className="text-muted-foreground"> / loss </span>
-            {head ? (head.loss - minLoss).toFixed(2) : '–'}
+            {head ? Math.max(0, head.loss - minLoss).toFixed(2) : '–'}
           </div>
         </div>
       </div>
