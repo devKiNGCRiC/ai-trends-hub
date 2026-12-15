@@ -1,0 +1,38 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ai-trends-hub",
+  // Built by `opennextjs-cloudflare build`; don't change these two.
+  "main": ".open-next/worker.js",
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "services": [
+    {
+      // Must match "name" above.
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "ai-trends-hub"
+    }
+  ],
+  // Abuse protection for /api/*. See src/lib/rate-limit.ts.
+  // namespace_id is any number unique within your Cloudflare account.
+  "ratelimits": [
+    {
+      // Each visitor (by IP): 10 AI requests per minute per demo.
+      "name": "PER_VISITOR_LIMITER",
+      "namespace_id": "1001",
+      "simple": { "limit": 10, "period": 60 }
+    },
+    {
+      // Everyone together: 120 per minute per demo, to protect the free API quotas.
+      "name": "SITEWIDE_LIMITER",
+      "namespace_id": "1002",
+      "simple": { "limit": 120, "period": 60 }
+    }
+  ],
+  "observability": { "enabled": true }
+  // Secrets (GOOGLE_GEMINI_API_KEY, HUGGING_FACE_API_KEY) are NOT stored here.
+  // Set them with: npx wrangler secret put GOOGLE_GEMINI_API_KEY
+}
